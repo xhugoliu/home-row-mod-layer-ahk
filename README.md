@@ -2,7 +2,7 @@
 
 # home-row-mod-layer-ahk
 
-**简体中文** · [English](#en)
+<p align="center"><a href="#en">English</a></p>
 
 一个 AutoHotkey v1 脚本，用来把笔记本自带键盘改造成类似个人分体键盘工作流的精简版本。
 
@@ -45,7 +45,7 @@
 
 # home-row-mod-layer-ahk
 
-[简体中文](#zh) · **English**
+<p align="center"><a href="#zh">简体中文</a></p>
 
 An AutoHotkey v1 script for using a laptop keyboard like a reduced version of my split keyboard workflow.
 
